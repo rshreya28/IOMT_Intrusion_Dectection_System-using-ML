@@ -28,7 +28,7 @@ TEST_PATH = os.path.join(
     PROJECT_ROOT,
     "data",
     "raw",
-    "test_iomt.csv"
+    "test_iomt_demo.csv"
 )
 
 
